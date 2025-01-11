@@ -664,6 +664,9 @@ footer p {
 .thesis-info1 ul {
   margin-top: 20px; /* Adds space above the bullet points */
 }
+.thesis-info1 h3 {
+  margin-bottom: 10px; /* Adds space above the bullet points */
+}
 
 .thesis-info1 p {
   margin-bottom: 10px; /* Adds space below each paragraph */
