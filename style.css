@@ -745,3 +745,75 @@ footer p {
   color: white;
 }
 
+
+
+
+/* Global Reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Set max-width and margin for body to prevent text from stretching too wide */
+body {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* For tablets and mobile screens */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column; /* Stack elements vertically */
+  }
+
+  .item {
+    flex: 1 1 100%; /* Full width on smaller screens */
+  }
+
+  h1 {
+    font-size: 2.5rem; /* Make headlines smaller */
+  }
+
+  p {
+    font-size: 1rem; /* Ensure text is readable */
+  }
+}
+
+/* For very small screens like mobile phones */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem; /* Reduce font size further for smaller screens */
+  }
+
+  .item {
+    flex: 1 1 100%; /* Ensure each item takes full width */
+  }
+
+  .container {
+    padding: 0.5rem;
+  }
+}
+
+/* Universal grid layout */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Auto-adjust columns */
+  gap: 2rem;
+}
+
+.grid-item {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
