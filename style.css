@@ -265,6 +265,7 @@ section {
 
 #about {
   position: relative;
+  margin-bottom: 100px;
 }
 
 .about-containers {
@@ -333,6 +334,7 @@ section {
 
 #skills {
   position: relative;
+  /* margin-bottom: -100px; */
 }
 
 .skills-sub-title {
@@ -577,6 +579,7 @@ footer p {
   background-color: #fff;
   text-align: center;
   min-height: 100vh;  /* This will make the section fill the entire height of the viewport */
+  margin-bottom: 50px;
 }
 
 #thesis .title {
