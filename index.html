@@ -10,10 +10,12 @@
   </head>
   <body>
     <nav id="desktop-nav">
-      <div class="logo">            </div>
+      <div class="logo"></div>
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
+          <li><a href="#thesis">Theses</a></li>
+          <li><a href="#experience">Experiences</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -30,6 +32,8 @@
         </div>
         <div class="menu-links">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#thesis" onclick="toggleMenu()">Theses</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Experiences</a></li>
           <li><a href="#skills" onclick="toggleMenu()">skills</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
@@ -38,7 +42,10 @@
     </nav>
     <section id="profile">
       <div class="section__pic-container">
-        <img src="assets/profile_pic.png" alt="Ekagra Gupta's profile picture" />
+        <img
+          src="assets/profile_pic.png"
+          alt="Ekagra Gupta's profile picture"
+        />
       </div>
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
@@ -61,26 +68,23 @@
             alt="My LinkedIn profile"
             class="icon"
             onclick="window.open('https://www.linkedin.com/in/ekagra-gupta-119003177/', '_blank')"
-/>
+          />
           <img
             src="./assets/github.png"
             alt="My Github profile"
             class="icon"
             onclick="window.open('https://github.com/EkagraGupta', '_blank')"
-/>
+          />
         </div>
       </div>
     </section>
+
     <section id="about">
       <p class="section__text__p1">Get To Know More</p>
       <h1 class="title">About Me</h1>
       <div class="section-container">
         <div class="section__pic-container">
-          <img
-            src="assets/pic2.jpg"
-            alt="Profile picture"
-            class="about-pic"
-          />
+          <img src="assets/pic2.jpg" alt="Profile picture" class="about-pic" />
         </div>
         <div class="about-details-container">
           <div class="about-containers">
@@ -91,302 +95,593 @@
                 class="icon"
               />
               <h3>Education</h3>
-              <p>M.Sc. Electrical Engineering (Smart Systems)<br />B.Tech. Electronics and Communication Engineering</p>
+              <div class="education-section">
+                <img
+                  src="./assets/uni_stuttgart_logo.png"
+                  alt="University 1 Logo"
+                  class="uni-logo"
+                />
+                <div class="education-details">
+                  <h4>M.Sc. Electrical Engineering (Smart Systems)</h4>
+                  <p>
+                    Universität Stuttgart<br />
+                    2021 - 2024
+                  </p>
+                </div>
+              </div>
+              <div class="education-section">
+                <img
+                  src="./assets/ggsipu_logo.png"
+                  alt="University 2 Logo"
+                  class="uni-logo"
+                />
+                <div class="education-details">
+                  <h4>B.Tech. Electronics and Communication Engineering</h4>
+                  <p>
+                    Guru Gobind Singh Indraprastha University (MAIT)<br />
+                    2017 - 2021
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
           <div class="text-container">
             <p>
-              I am a Master's graduate in Electrical Engineering from Universität Stuttgart, having completed my thesis titled “Soft Labeling in Advanced Data Augmentation Strategies for Image Classification Training” at the Institut für Automatisierungstechnik und Softwaresysteme (IAS).. With over two years of diverse experience in machine learning, deep learning, and computer vision, I have contributed to impactful projects in autonomous systems and industrial applications. During my internship at Bosch Center for Artificial Intelligence, I evaluated advanced vision transformers through data manipulation in real-world scenarios, while at Daimler Truck AG, I developed custom scripts and VBA integrations to optimize simulation tools. At Fraunhofer IPA, I have enhanced transport monitoring systems and currently focus on object detection in computer vision projects. Proficient in Python, C++, and Matlab, with expertise in PyTorch and TensorFlow, I have applied my skills to Li-ion battery modeling, driverless systems, and robustness evaluation in machine learning, presenting findings on adversarial distance estimation at IMECE 2024.            </p>
+              Built a strong foundation in machine learning, deep learning, and
+              computer vision, acquiring skills in Python, C++, MatLab, and
+              frameworks like PyTorch and TensorFlow. Gained industry insights
+              through research and practical applications in autonomous systems,
+              simulation tools, industrial production systems and transport
+              monitoring systems. Developed expertise in collaborative
+              problem-solving, innovation, and adaptability through diverse
+              projects in renowned organizations. Bridged the gap between
+              theoretical research and practical implementation in real-world
+              industrial applications. Aspire to advance cutting-edge research in
+              machine learning and computer vision, contributing to innovative
+              solutions in autonomous systems, industrial automation, and
+              robustness evaluation in AI technologies.
+            </p>
           </div>
         </div>
       </div>
-      <img
+      <!-- <img
         src="./assets/arrow.png"
         alt="Arrow icon"
         class="icon arrow"
-        onclick="location.href='./#skills'"
-      />
+        onclick="location.href='./#experience'"
+      /> -->
     </section>
-    <section id="skills">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Skills</h1>
-      <div class="skills-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="skills-sub-title">Software and Web Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="assets/ibm_lsf_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>IBM LSF</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/pytorch_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>PyTorch</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/tensorflow_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>TensorFlow</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/azure.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Microsoft Azure</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/simulink_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Simulink</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/simpack_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Simpack</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
+
+    <!-- Thesis -->
+    
+    <section id="thesis">
+      <p class="section__text__p1">Dive Into My</p>
+      <h1 class="title">Theses</h1>
+
+      <div class="thesis-container">
+        <div class="thesis-card">
+          <div class="thesis-header">
+            <h1>Master Thesis (Masterarbeit)</h1>
+            <a href="assets/Masterarbeit_Ekagra_Gupta.pdf" target="_blank" class="pdf-link">Download PDF</a> <!-- Link to the PDF -->
+          </div>
+          <div class="thesis-body">
+            <img
+              src="assets/ma_flow.png"
+              alt="IPV Product"
+              class="thesis-image1"
+            />
+            <div class="thesis-info1">
+              <h3>Soft Labeling in Advanced Data Augmentation Strategies for Image Classification Training.</h3>
+              <p>Institut für Automatisierungstechnik und Softwaresysteme (IAS)</p>
+              <p>
+                <strong>Duration:</strong> June 2024 - November 2024
+              </p>
+              <ul>
+                <li>Developed and evaluated four adaptive label smoothing methods to enhance model generalization and robustness in image classification, with a focus on dynamic label confidence adjustment.</li>
+                <li>Conducted extensive experiments on CIFAR-10, CIFAR-100, and Tiny-ImageNet, identifying limitations and future opportunities, particularly regarding augmentation-dependent label adjustments and the need for further studies on the Human Visual System.</li>
+              </ul>
             </div>
           </div>
-          <div class="details-container">
-            <h2 class="skills-sub-title">Programming Languages and OS</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="assets/python_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Python</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/matlab_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MatLab</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/cpp_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>C++</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/git_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/linux_ixon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Linux</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="assets/ros2_icon.png"
-                  alt="skills icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>ROS2</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
+        </div>
+        
+        <div class="thesis-card">
+          <div class="thesis-header">
+            <h1>Research Thesis (Forschungsarbeit)</h1>
+            <a href="assets/Forschungsarbeit_FinalDraft.pdf" target="_blank" class="pdf-link">Download PDF</a> <!-- Link to the PDF -->
+          </div>
+          <div class="thesis-body">
+            <img
+              src="assets/project1_im.png"
+              alt="IPV Product"
+              class="thesis-image"
+            />
+            <div class="thesis-info">
+              <h3>Structured Comparison of Metrics to Evaluate the Robustness of Image Classification Models.</h3>
+              <p>Institut für Automatisierungstechnik und Softwaresysteme (IAS)</p>
+              <p>
+                <strong>Duration:</strong> August 2023 - October 2023
+              </p>
+              <ul>
+                <li>Conducted a structured comparison of metrics (Adversarial Distance, CLEVER Score) for evaluating image classification robustness on WideResNet models trained with CIFAR-10, demonstrating bounds via Lipschitz Continuity.</li>
+                <li>Implemented an early-stopping Projected Gradient Descent algorithm using CleverHans, reducing adversarial attack iterations by 50% while maintaining model accuracy and achieving a 30% improvement in robustness.</li>
+              </ul>
+              
             </div>
           </div>
         </div>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
     </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="skills-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
+    
+
+    <!-- Experience -->
+      <section id="experience">
+        <p class="section__text__p1">Explore My</p>
+        <h1 class="title">Experience</h1>
+
+        <div class="experience-container">
+          <div class="experience-card">
+            <div class="experience-header">
               <img
-                src="assets/project1_im.png"
-                alt="Project 1"
-                class="project-img"
+                src="assets/fraunhofer_logo.png"
+                alt="Fraunhofer Logo"
+                class="experience-logo"
               />
             </div>
-            <h2 class="skills-sub-title project-title">Structured Comparison of Metrics to Evaluate the Robustness of Image Classification Models</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/EkagraGupta/ForschungsArbeit.git', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://colab.research.google.com/drive/1gBwYimWIdaxope-nU9W6oqQmyiUIYQvS?usp=sharing')"
-              >
-                Notebook
-              </button>
+            <div class="experience-body">
+              <img
+                src="assets/fraunhofer_product2.png"
+                alt="Fraunhofer Product"
+                class="product-image"
+              />
+              <div class="experience-info">
+                <h3>Student Assistant</h3>
+                <p><strong>Company:</strong> Fraunhofer IPA</p>
+                <p><strong>Duration:</strong> August 2024 - Present</p>
+                <p>
+                  Currently benchmarking a defect-classification task using
+                  the DeiT vision transformer on industrial battery images.
+                  Streamlined dataset preparation by auto-labeling defects in
+                  high-resolution manufacturing component images using YOLOv5,
+                  SAM, and SAM2 for bounding box and mask generation, ensuring
+                  high-quality annotations and significantly improving
+                  workkflow efficiency.
+                </p>
+              </div>
             </div>
           </div>
 
-          <div class="details-container color-container">
-            <div class="article-container">
+          <div class="experience-card">
+            <div class="experience-header">
               <img
-                src="assets/proj2.png"
-                alt="Project 1"
-                class="project-img"
+                src="assets/bosch_logo.png"
+                alt="Bosch Logo"
+                class="experience-logo"
               />
             </div>
-            <h2 class="skills-sub-title project-title">A practical approach to evaluating the adversarial distance for machine learning classifiers</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Georgsiedel/adversarial-distance-estimation.git', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://arxiv.org/abs/2409.03598')"
-              >
-                Paper
-              </button>
-            </div>
-          </div>
-          
-          <div class="details-container color-container">
-            <div class="article-container">
+            <div class="experience-body">
               <img
-                src="assets/project2_im.png"
-                alt="Project 3"
-                class="project-img"
+                src="assets/nuscenes_product.jpeg"
+                alt="Bosch Product"
+                class="product-image"
               />
-            </div>
-            <h2 class="skills-sub-title project-title">Deep Convolutional Generative Adversarial Network</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/EkagraGupta/DCGAN-Model', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://colab.research.google.com/drive/1QWTu6mewiA-nKTAI79XvdhRb6OKH0CoH?usp=sharing')"
-              >
-                Notebook
-              </button>
+              <div class="experience-info">
+                <h3>Internship</h3>
+                <p>
+                  <strong>Company:</strong> Bosch Center for Artificial
+                  Intelligence
+                </p>
+                <p><strong>Duration:</strong> November 2023 - April 2024</p>
+                <p>
+                  Developed and integrated robustness metrics to evaluate
+                  object-centric data changes on perception models,
+                  benchmarking detection accuracy and robustness of vision
+                  transformers (StreamPETR, FAR3D, FIERY) for autonomous
+                  driving. Simulated real-world data variations in nuScenes,
+                  such as common corruptions and instance-specific
+                  manipulations, achieving 100% object isolation accuracy.
+                  Optimized model evaluation on NVIDIA A100 and V100 GPUs,
+                  reducing inference time by 40% while idendifying key
+                  performance bottlenecks in the models.
+                </p>
+              </div>
             </div>
           </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:ekagrag99@gmail.com" target="_blank">ekagrag99@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://linkedin.com/in/ekagra-gupta-119003177" target="_blank">LinkedIn</a></p>
 
+          <div class="experience-card">
+            <div class="experience-header">
+              <img
+                src="assets/daimler_truck_logo.png"
+                alt="Daimler Logo"
+                class="experience-logo"
+              />
+            </div>
+            <div class="experience-body">
+              <img
+                src="assets/daimler_truck_product.png"
+                alt="Daimler Product"
+                class="product-image"
+              />
+              <div class="experience-info">
+                <h3>Working Student</h3>
+                <p><strong>Company:</strong> Daimler Truck AG</p>
+                <p><strong>Duration:</strong> February 2023 - October 2023</p>
+                <p>
+                  Enhanced the MoLaSim tool by integrating VBA scripts,
+                  boosting analysis speed by 25% and usability by 15%.
+                  Automated Simpack workflows using Python, reducing data
+                  export time by 30% and increasing accuracy by 10%.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="experience-card">
+            <div class="experience-header">
+              <img
+                src="assets/fraunhofer_logo.png"
+                alt="Fraunhofer Logo"
+                class="experience-logo"
+              />
+            </div>
+            <div class="experience-body">
+              <img
+                src="assets/fraunhofer_product1.png"
+                alt="Fraunhofer Product"
+                class="product-image"
+              />
+              <div class="experience-info">
+                <h3>Student Assistant</h3>
+                <p><strong>Company:</strong> Fraunhofer IPA</p>
+                <p><strong>Duration:</strong> April 2023 - September 2023</p>
+                <p>
+                  Conducted extensive literature research and analyzed data
+                  from over 50 sources to forecast commodity price trends.
+                  Designed a Python-based dashboard for transport route
+                  monitoring, integrating real-time data from 10+ sources and
+                  enhancing systems functionality by 30%. Independently
+                  developed a route planning module that reduced transport
+                  planning time by 20% and improved route optimization by 15%.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="experience-card">
+            <div class="experience-header">
+              <img
+                src="assets/ipv_logo.png"
+                alt="Fraunhofer Logo"
+                class="experience-logo"
+              />
+            </div>
+            <div class="experience-body">
+              <img
+                src="assets/ipv_product.jpg"
+                alt="IPV Product"
+                class="product-image"
+              />
+              <div class="experience-info">
+                <h3>Student Research Assistant</h3>
+                <p><strong>Company:</strong> Universität Stuttgart IPV</p>
+                <p>
+                  <strong>Duration:</strong> January 2022 - September 2022
+                </p>
+                <p>
+                  Designed and simulated Li-ion battery models in MATLAB
+                  Simulink, achieving a 95% correlation with experimental
+                  data. Implemented algorithms for estimating State of Charge
+                  (SoC) and State of Health (SoH) degradation. Characterized
+                  Li-ion cells across a temperature range of -20°C to 60°C
+                  using Distribution of Relaxation Time (DRT) analysis from
+                  synthetic EIS data.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <p>Copyright &#169; 2024 Ekagra Gupta. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
+      </section>
+
+        <section id="skills">
+          <p class="section__text__p1">Uncover My</p>
+          <h1 class="title">Skills</h1>
+          <div class="skills-details-container">
+            <div class="about-containers">
+              <div class="details-container">
+                <h2 class="skills-sub-title">Software and Web Development</h2>
+                <div class="article-container">
+                  <article>
+                    <img
+                      src="assets/ibm_lsf_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>IBM LSF</h3>
+                      <p>Intermediate</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/pytorch_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>PyTorch</h3>
+                      <p>Experienced</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/tensorflow_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>TensorFlow</h3>
+                      <p>Basic</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/azure.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>Microsoft Azure</h3>
+                      <p>Intermediate</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/simulink_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>Simulink</h3>
+                      <p>Intermediate</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/simpack_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>Simpack</h3>
+                      <p>Basic</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="details-container">
+                <h2 class="skills-sub-title">Programming Languages and OS</h2>
+                <div class="article-container">
+                  <article>
+                    <img
+                      src="assets/python_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>Python</h3>
+                      <p>Experienced</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/matlab_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>MatLab</h3>
+                      <p>Intermediate</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/cpp_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>C++</h3>
+                      <p>Basic</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/git_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>Git</h3>
+                      <p>Intermediate</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/linux_ixon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>Linux</h3>
+                      <p>Experienced</p>
+                    </div>
+                  </article>
+                  <article>
+                    <img
+                      src="assets/ros2_icon.png"
+                      alt="skills icon"
+                      class="icon"
+                    />
+                    <div>
+                      <h3>ROS2</h3>
+                      <p>Basic</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- <img
+            src="./assets/arrow.png"
+            alt="Arrow icon"
+            class="icon arrow"
+            onclick="location.href='./#projects'"
+          /> -->
+        </section>
+
+        <section id="projects">
+          <p class="section__text__p1">Browse My Recent</p>
+          <h1 class="title">Projects</h1>
+          <div class="skills-details-container">
+            <div class="about-containers">
+              <!-- <div class="details-container color-container">
+                <div class="article-container">
+                  <img
+                    src="assets/project1_im.png"
+                    alt="Project 1"
+                    class="project-img"
+                  />
+                </div>
+                <h2 class="skills-sub-title project-title">
+                  Structured Comparison of Metrics to Evaluate the Robustness of
+                  Image Classification Models
+                </h2>
+                <div class="btn-container">
+                  <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="window.open('https://github.com/EkagraGupta/ForschungsArbeit.git', '_blank')"
+                  >
+                    Github
+                  </button>
+                  <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="window.open('https://colab.research.google.com/drive/1gBwYimWIdaxope-nU9W6oqQmyiUIYQvS?usp=sharing')"
+                  >
+                    Notebook
+                  </button>
+                </div>
+              </div> -->
+
+              <div class="details-container color-container">
+                <div class="article-container">
+                  <img
+                    src="assets/proj2.png"
+                    alt="Project 1"
+                    class="project-img"
+                  />
+                </div>
+                <h2 class="skills-sub-title project-title">
+                  A practical approach to evaluating the adversarial distance
+                  for machine learning classifiers
+                </h2>
+                <div class="btn-container">
+                  <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="window.open('https://github.com/Georgsiedel/adversarial-distance-estimation.git', '_blank')"
+                  >
+                    Github
+                  </button>
+                  <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="window.open('https://arxiv.org/abs/2409.03598')"
+                  >
+                    Paper
+                  </button>
+                </div>
+              </div>
+
+              <div class="details-container color-container">
+                <div class="article-container">
+                  <img
+                    src="assets/project2_im.png"
+                    alt="Project 3"
+                    class="project-img"
+                  />
+                </div>
+                <h2 class="skills-sub-title project-title">
+                  Deep Convolutional Generative Adversarial Network
+                </h2>
+                <div class="btn-container">
+                  <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="window.open('https://github.com/EkagraGupta/DCGAN-Model', '_blank')"
+                  >
+                    Github
+                  </button>
+                  <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="window.open('https://colab.research.google.com/drive/1QWTu6mewiA-nKTAI79XvdhRb6OKH0CoH?usp=sharing')"
+                  >
+                    Notebook
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- <img
+            src="./assets/arrow.png"
+            alt="Arrow icon"
+            class="icon arrow"
+            onclick="location.href='./#contact'"
+          /> -->
+        </section>
+        <section id="contact">
+          <p class="section__text__p1">Get in Touch</p>
+          <h1 class="title">Contact Me</h1>
+          <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+              <img
+                src="./assets/email.png"
+                alt="Email icon"
+                class="icon contact-icon email-icon"
+              />
+              <p>
+                <a href="mailto:ekagrag99@gmail.com" target="_blank"
+                  >ekagrag99@gmail.com</a
+                >
+              </p>
+            </div>
+            <div class="contact-info-container">
+              <img
+                src="./assets/linkedin.png"
+                alt="LinkedIn icon"
+                class="icon contact-icon"
+              />
+              <p>
+                <a
+                  href="https://linkedin.com/in/ekagra-gupta-119003177"
+                  target="_blank"
+                  >LinkedIn</a
+                >
+              </p>
+            </div>
+          </div>
+        </section>
+        <footer>
+          <nav>
+            <div class="nav-links-container">
+              <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#thesis">Theses</a></li>
+                <li><a href="#experience">Experiences</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+          </nav>
+          <p>Copyright &#169; 2024 Ekagra Gupta. All Rights Reserved.</p>
+        </footer>
+        <script src="script.js"></script>
+      </body>
+    </html>
   </body>
 </html>
