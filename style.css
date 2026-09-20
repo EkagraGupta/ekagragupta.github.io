@@ -7,12 +7,6 @@
   padding: 0;
 }
 
-html,
-body {
-  overflow-x: hidden;
-  width: 100%;
-}
-
 body {
   font-family: "Poppins", sans-serif;
 }
@@ -187,6 +181,7 @@ section {
   width: 400px;
   margin: auto 0;
   overflow: hidden;
+  flex-shrink: 0;
 }
 
 .section__pic-container img {
@@ -325,7 +320,8 @@ section {
 
 .section-container {
   gap: 4rem;
-  height: 80%;
+  height: auto;
+  align-items: center;
 }
 
 .section__pic-container {
@@ -407,7 +403,7 @@ article .icon {
 .project-img {
   border-radius: 2rem;
   width: 50%;
-  height: 50%;
+  height: auto;
 }
 
 .project-title {
@@ -463,7 +459,9 @@ article .icon {
 /* FOOTER SECTION */
 
 footer {
-  height: 26vh;
+  height: auto;
+  min-height: 26vh;
+  padding-bottom: 1rem;
   margin: 0 1rem;
 }
 
@@ -476,6 +474,7 @@ footer p {
   padding: 50px 0;
   background-color: #fff;
   text-align: center;
+  height: auto;
   min-height: 100vh;  /* This will make the section fill the entire height of the viewport */
 }
 
@@ -486,11 +485,11 @@ footer p {
 
 .experience-container {
   display: flex;
-  overflow-x: scroll;
+  overflow-x: auto;
   gap: 20px;
   padding: 0 20px;
   scroll-snap-type: x mandatory;
-  height: 70%;  /* Make sure the container fills the height of the section */
+  height: auto;
 }
 
 .experience-card {
@@ -566,6 +565,8 @@ footer p {
     flex-direction: column;
     gap: 30px;
     padding: 0 10px;
+    height: auto;
+    overflow: visible;
   }
 
   .experience-card {
@@ -598,6 +599,7 @@ footer p {
   padding: 50px 0;
   background-color: #fff;
   text-align: center;
+  height: auto;
   min-height: 100vh;  /* This will make the section fill the entire height of the viewport */
   margin-bottom: 50px;
 }
@@ -609,11 +611,11 @@ footer p {
 
 .thesis-container {
   display: flex;
-  overflow-x: scroll;
+  overflow-x: auto;
   gap: 20px;
   padding: 0 20px;
   scroll-snap-type: x mandatory;
-  height: 70%;  /* Make sure the container fills the height of the section */
+  height: auto;
 }
 
 .thesis-card {
@@ -657,11 +659,11 @@ footer p {
 
 .thesis-image,
 .thesis-image1 {
-  width: 40%;
-  max-width: 320px;
+  width: 45%;
+  max-width: 560px;
   height: auto;
-  max-height: 300px;
-  object-fit: cover;
+  max-height: 420px;
+  object-fit: contain;
   border-radius: 8px;
   flex-shrink: 0;
 }
@@ -720,6 +722,8 @@ footer p {
     flex-direction: column;
     gap: 30px;
     padding: 0 10px;
+    height: auto;
+    overflow: visible;
   }
 
   .thesis-card {

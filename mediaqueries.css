@@ -50,7 +50,8 @@
 @media screen and (max-width: 600px) {
   #contact,
   footer {
-    height: 40vh;
+    height: auto;
+    min-height: 40vh;
   }
   #profile {
     height: 83vh;
@@ -99,6 +100,9 @@
   }
   .text-container {
     text-align: justify;
+  }
+  .project-img {
+    width: 90%;
   }
   .education-section {
     flex-direction: column;
