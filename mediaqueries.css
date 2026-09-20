@@ -87,7 +87,7 @@
     text-align: center;
   }
   .section__pic-container {
-    width: auto;
+    width: 46vw;
     height: 46vw;
     justify-content: center;
   }
@@ -99,5 +99,13 @@
   }
   .text-container {
     text-align: justify;
+  }
+  .education-section {
+    flex-direction: column;
+  }
+  .uni-logo {
+    width: 40%;
+    margin-right: 0;
+    margin-bottom: 1rem;
   }
 }
