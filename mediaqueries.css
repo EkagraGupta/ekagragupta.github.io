@@ -99,7 +99,7 @@
     font-size: 2rem;
   }
   .text-container {
-    text-align: justify;
+    text-align: left; /* justify stretched the gaps between words */
   }
   .project-img {
     width: 90%;

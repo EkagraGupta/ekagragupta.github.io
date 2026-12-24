@@ -1105,3 +1105,23 @@ section:not(#profile) > .section__text__p1:hover::after {
     flex: 1 1 100%;
   }
 }
+
+/* About: centre photo + details and cap the line length on wide screens */
+#about .section-container {
+  justify-content: center;
+}
+
+#about .about-details-container {
+  max-width: 820px;
+}
+
+@media screen and (max-width: 1200px) {
+  #about .about-details-container {
+    margin: 0 auto; /* centred when stacked under the photo */
+  }
+
+  /* photo stacks under the title: give it room to breathe */
+  #about .section__pic-container {
+    margin-top: 1.5rem;
+  }
+}
